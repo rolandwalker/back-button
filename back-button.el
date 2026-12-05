@@ -10,6 +10,12 @@
 ;; EmacsWiki: BackButton
 ;; Keywords: convenience, navigation, interface
 ;; Package-Requires: ((nav-flash "1.0.0") (smartrep "0.0.3") (list-utils "0.4.2") (persistent-soft "0.8.8") (pcache "0.2.3"))
+;; Package-Origin: (back-button :url "https://github.com/rolandwalker/back-button")
+;; Package-Requires-Origins: ((nav-flash :url "https://github.com/rolandwalker/nav-flash")
+;;                            (smartrep :url "https://github.com/myuhe/smartrep.el")
+;;                            (list-utils :url "https://github.com/rolandwalker/list-utils")
+;;                            (persistent-soft :url "https://github.com/rolandwalker/persistent-soft")
+;;                            (pcache :url "https://github.com/sigma/pcache"))
 ;;
 ;; Simplified BSD License
 ;;
